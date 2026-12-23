@@ -1,0 +1,22 @@
+{
+  "dataset": "movies",
+  "backend": "all-MiniLM-L6-v2, offline CPU reconstruction",
+  "num_users": 123960,
+  "num_items": 50052,
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "item_dim": 384,
+  "encoder_output_sha256": "3e4715b3bcf2d1dbf1ee9fab3e2c74abdfcc7c39a9a1f1c136d2e03d1e0213e5",
+  "item_sem_emb_sha256": "846ff13b4b3e6faa5ba208e2b1d174343511946a342ce0e5e32ae6749c638e7f",
+  "final_normalization": "build_llm_bridge_features.l2_normalize",
+  "topm": 100,
+  "max_history": 50,
+  "exclude_train_seen": false,
+  "block_size": 192,
+  "input": "training interactions only",
+  "seconds": 93.497,
+  "outputs": [
+    "item_sem_emb.npy",
+    "user_sem_emb.npy",
+    "user_prior_topm_llm.npy"
+  ]
+}
