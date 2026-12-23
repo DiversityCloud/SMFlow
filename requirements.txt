@@ -1,0 +1,7 @@
+# Tested on Python 3.11. Select a PyTorch build appropriate for the host.
+numpy==2.3.4
+torch==2.9.0
+tqdm==4.66.4
+# Local MiniLM snapshot reader for preprocessing
+safetensors==0.4.4
+tokenizers==0.22.0
