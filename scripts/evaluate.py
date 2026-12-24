@@ -2,7 +2,7 @@
 """
 Evaluate a TextFM checkpoint using the original test split and ranking protocol.
 
-python scripts/evaluate.py --dataset steam --checkpoint PATH --data-dir /path/to/steam_v9
+
 
 
 """
