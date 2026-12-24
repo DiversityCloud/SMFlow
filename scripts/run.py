@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
-"""Preview the released training settings, or train a new model with --train.
+"""
+Preview the released training settings.
 
-    python scripts/run.py --dataset video
-    python scripts/run.py --dataset steam --data-dir /path/to/steam_v9 --train
-
-Training starts from scratch. It does not require a saved checkpoint.
+ 
 """
 
 import argparse
