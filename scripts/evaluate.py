@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Evaluate a TextFM checkpoint using the original test split and ranking protocol.
+"""
+Evaluate a TextFM checkpoint using the original test split and ranking protocol.
 
-    python scripts/evaluate.py --dataset video --checkpoint PATH --smoke
-    python scripts/evaluate.py --dataset steam --checkpoint PATH --data-dir /path/to/steam_v9
+python scripts/evaluate.py --dataset steam --checkpoint PATH --data-dir /path/to/steam_v9
 
-Smoke mode evaluates four test users on the CPU and prints a diagnostic only.
-Full runs save test_metrics.json in a new directory under outputs/<dataset>/.
+
 """
 
 import argparse
