@@ -1,4 +1,4 @@
-"""Prepare TextFM splits, item profiles and semantic features."""
+"""Prepare item profiles and semantic features."""
 
 from __future__ import annotations
 
