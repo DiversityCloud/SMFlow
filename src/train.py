@@ -1,11 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Training utilities for LLM-guided Semantic SB/FM Rec.
 
-Implemented schemes:
-- Scheme 2: LLM-defined semantic SB reference kernel for training source sampling.
-- Scheme 4: LLM semantic intermediate bridge X0 -> m_u -> X1.
-"""
 
 from __future__ import annotations
 
