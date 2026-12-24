@@ -1,19 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Build LLM/Semantic features for LLM-guided SB/FM Rec.
+"""
 
-Outputs:
-- item_sem_emb.npy: normalized semantic item embeddings, shape [num_items+1, d]
-- user_sem_emb.npy: normalized user intent embeddings from train_seq only, shape [num_users+1, d]
-- user_prior_topm_llm.npy: top-M semantic source anchors for each user, shape [num_users+1, topm]
 
 Input item text formats supported:
 1) TSV: item_id<TAB>text
 2) JSONL: {"item_id": 123, "text": "..."}
 3) Plain TXT: item_id text ...  (first whitespace-separated token is item_id)
 
-Optional user intent text JSONL/TSV can be provided if you already used an LLM to summarize each user's training history.
-Otherwise user_sem_emb is the mean of training-history item embeddings.
 """
 
 from __future__ import annotations
