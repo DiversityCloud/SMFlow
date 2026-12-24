@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Main entry for LLM-guided Semantic SB/FM recommendation."""
+"""Main entry for LLM-guided Semantic  recommendation."""
 
 from __future__ import annotations
 
