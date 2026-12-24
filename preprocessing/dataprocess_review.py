@@ -1,29 +1,5 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Universal data processing for Amazon/Yelp review data.
-
-Outputs a single processed.pkl plus text prior files for Review-anchored
-Discrete Schrödinger Bridge Flow Matching recommendation.
-
-Expected review input formats:
-  - Amazon 5-core JSONL/GZ: reviewerID, asin, overall, unixReviewTime, reviewText, summary
-  - Yelp review JSONL/GZ: user_id, business_id, stars, date, text
-Optional metadata:
-  - Amazon meta JSONL/GZ: asin, title, categories, description, brand
-  - Yelp business JSONL/GZ: business_id, name, categories, attributes, city, state
-
-The script builds:
-  - user/item id mappings
-  - chronological leave-one-out train/val/test split
-  - item text embeddings from training reviews + metadata
-  - user-level review-prior candidate list q_rev top-M based on training history
-
-Important leakage control:
-  - item text embeddings use only training reviews plus item metadata.
-  - user prior uses only each user's training interactions.
-  - validation/test target reviews are not used in user prior.
-"""
 
 from __future__ import annotations
 
