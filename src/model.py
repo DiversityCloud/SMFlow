@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""LLM-guided Semantic SB/FM model.
-
-Two added mechanisms:
-1) LLM/Semantic condition: v_theta(z_t, t, S_u, r_u).
-2) Semantic midpoint bridge: X0 -> m_u -> X1, where m_u = Proj(r_u).
-"""
 
 from __future__ import annotations
 
