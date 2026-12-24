@@ -1,4 +1,4 @@
-"""Local all-MiniLM-L6-v2 inference for prepare.py, without hub or GPU access."""
+"""Local all-MiniLM-L6-v2 inference for prepare.py."""
 
 import json
 
