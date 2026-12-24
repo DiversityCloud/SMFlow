@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Steam data preprocessing for RDSBRec / RPFRec / SB-Flow recommendation.
 
-Beauty-style profile version: Steam reviews are compressed into compact item profiles
+
+Profile version: Steam reviews are compressed into compact item profiles
 with fields analogous to the Amazon Beauty preprocessing: Title, Category, Brand,
 Product type, Average rating, Key attributes, Positive aspects, Negative aspects.
 
@@ -24,17 +24,12 @@ Supported input formats:
   3) Steam item metadata, e.g. steam_games.json.gz
        id, app_name/title, genres, tags, specs, developer, publisher, price, release_date
 
-Outputs compatible with the V5/V6/V7 training code:
+Outputs:
   - processed.pkl
   - item_text_emb.npy
   - user_prior_topm.npy
   - item_texts_sample.txt
   - stats.json
-
-Leakage control:
-  - item profile text uses only training reviews plus item metadata.
-  - user review prior q_rev uses only each user's training sequence.
-  - validation/test target reviews are not used to build user priors.
 """
 
 from __future__ import annotations
