@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
-"""
-Evaluate a TextFM checkpoint using the original test split and ranking protocol.
 
-
-
-
-"""
 
 import argparse
 import json
