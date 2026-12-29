@@ -1,7 +1,5 @@
 # Preparing the TextFM datasets
 
-Run `python preprocessing/prepare.py --help` from the repository root. Each command creates a **new** directory. The default is `data/processed/{dataset}_v9`. If that path already exists, pass a fresh `--output-dir`. This also applies to retries after an interruption. Only use a completed run for training.
-
 ## From reviews and metadata
 
 Each input contains one record per line. The loaders accept plain or gzip-compressed files and support the Python dictionary literals used by older metadata releases. Replace the example paths with local files. Use the same release for both inputs.
