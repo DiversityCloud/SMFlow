@@ -1,4 +1,4 @@
-"""Paths and shared checks for the four released TextFM configurations."""
+
 
 import json
 from datetime import datetime, timezone
