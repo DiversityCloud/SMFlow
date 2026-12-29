@@ -2,14 +2,6 @@
 # -*- coding: utf-8 -*-
 """
 
-
-Profile version: Steam reviews are compressed into compact item profiles
-with fields analogous to the Amazon Beauty preprocessing: Title, Category, Brand,
-Product type, Average rating, Key attributes, Positive aspects, Negative aspects.
-
-This script is designed for the UCSD McAuley Steam dataset:
-  https://cseweb.ucsd.edu/~jmcauley/datasets.html#steam_data
-
 Supported input formats:
   1) Version 2 review data, e.g. australian_user_reviews.json.gz
      Each line is a Python-literal/JSON dict:
